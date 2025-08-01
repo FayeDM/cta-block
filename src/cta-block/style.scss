@@ -1,0 +1,25 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.wp-block-create-block-cta-block {
+	background-color: #21759b;
+	color: #fff;
+	padding: 2px;
+}
+
+.scronly {
+  border: 0;
+  clip: rect(1px, 1px, 1px, 1px); /* IE6, IE7 */
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+  white-space: nowrap;
+}
