@@ -1,1 +1,28 @@
-.wp-block-create-block-cta-block{border:1px dotted red}.scronly{border:1px dashed #ccc;display:block;font-size:.9em;font-style:italic;height:auto;margin-top:.5em;opacity:.8;padding:2px 4px;position:static;width:auto;clip:unset;clip-path:unset}
+/*!**************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/cta-block/editor.scss ***!
+  \**************************************************************************************************************************************************************************************************************************************************/
+/**
+ * The following styles get applied inside the editor only.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+.wp-block-create-block-cta-block {
+  border: 1px dotted #f00;
+}
+
+.scronly {
+  opacity: 0.8;
+  font-style: italic;
+  font-size: 0.9em;
+  border: 1px dashed #ccc;
+  padding: 2px 4px;
+  margin-top: 0.5em;
+  display: block;
+  position: static;
+  height: auto;
+  width: auto;
+  clip: unset;
+  clip-path: unset;
+}
+
+/*# sourceMappingURL=index.css.map*/
